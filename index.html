@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Plan Nutricional y Rutina de Ejercicios</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #ebe1c7, #e2d1c3);
+        margin: 0;
+        padding: 0;
+        color: #333;
+    }
+
+    header {
+        background: url('https://upload.wikimedia.org/wikipedia/commons/4/4c/Roman_foods.jpg') center/cover;
+        color: white;
+        text-align: center;
+        padding: 80px 0;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+        font-family: 'Cinzel Decorative', serif;
+    }
+
+    header h1 {
+        font-size: 2.5em;
+        margin: 0;
+    }
+
+    section {
+        background: white;
+        border-radius: 15px;
+        width: 90%;
+        max-width: 1200px;
+        margin: 30px auto;
+        padding: 25px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+        font-family: 'Cinzel Decorative', serif;
+        color: #6b4226;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 25px;
+    }
+
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    th {
+        background-color: #f8e9d2;
+        font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+        background-color: #faf6f0;
+    }
+
+    .categoria {
+        font-size: 1.4em;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .bajo { border-top: 5px solid #e67e22; }
+    .normal { border-top: 5px solid #27ae60; }
+    .sobre { border-top: 5px solid #f1c40f; }
+    .obeso { border-top: 5px solid #c0392b; }
+
+    .ejercicio {
+        background-color: #f8f4ee;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: left;
+        margin-top: 10px;
+    }
+
+    .ejercicio h3 {
+        color: #6b4226;
+        font-size: 1.1em;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        font-size: 13px;
+        color: #555;
+    }
+
+    @media (max-width: 768px) {
+        table, th, td {
+            font-size: 12px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Plan Nutricional y Rutina de Ejercicios</h1>
+    <h2>Inspirado en la dieta romana</h2>
+    <p>Basado en alimentos clásicos del Imperio Romano: legumbres, frutas, cereales, aceite de oliva y vino moderado.  
+       Los ejercicios estan adaptados a cada categoría del IMC.</p>
+</header>
+
+<!-- BAJO PESO -->
+<section class="bajo">
+    <div class="categoria">Bajo Peso (IMC &lt; 18.5)</div>
+    <h2>Objetivo: Aumentar masa muscular y energía</h2>
+
+    <table>
+        <tr>
+            <th>Día</th>
+            <th>Desayuno</th>
+            <th>Merienda Mañana</th>
+            <th>Almuerzo</th>
+            <th>Merienda Tarde</th>
+            <th>Cena</th>
+        </tr>
+        <tr><td>Lunes</td><td>Pan integral con miel y leche</td><td>Nueces y frutas secas</td><td>Lentejas con arroz</td><td>Yogur natural</td><td>Pescado con verduras</td></tr>
+        <tr><td>Martes</td><td>Avena con frutas</td><td>Higo y queso fresco</td><td>Pollo al horno con papa</td><td>Batido de leche y plátano</td><td>Sopa de verduras y pan</td></tr>
+        <tr><td>Miércoles</td><td>Pan con aceite de oliva y manzana</td><td>Puñado de almendras</td><td>Garbanzos con ensalada</td><td>Pan con queso</td><td>Pasta con verduras</td></tr>
+        <tr><td>Jueves</td><td>Leche con cereales</td><td>Fruta fresca</td><td>Carne magra con arroz</td><td>Yogur</td><td>Ensalada con huevo</td></tr>
+        <tr><td>Viernes</td><td>Pan integral con miel</td><td>Frutos secos</td><td>Lentejas con carne</td><td>Queso fresco</td><td>Pescado y pan</td></tr>
+        <tr><td>Sábado</td><td>Batido de avena</td><td>Manzana</td><td>Pasta con salsa natural</td><td>Pan con mantequilla</td><td>Sopa con pan integral</td></tr>
+        <tr><td>Domingo</td><td>Yogur con frutas</td><td>Higos secos</td><td>Pollo con legumbres</td><td>Nueces</td><td>Verduras al vapor</td></tr>
+    </table>
+
+    <div class="ejercicio">
+        <h3>Rutina recomendada:</h3>
+        <ul>
+            <li>Ejercicio cardiovascular suave: caminata o trote ligero (30 min).</li>
+            <li>Entrenamiento de fuerza con peso corporal (3 veces/semana).</li>
+            <li>Yoga o estiramientos para mejorar flexibilidad.</li>
+            <li>Descanso adecuado y buena hidratación.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- PESO NORMAL -->
+<section class="normal">
+    <div class="categoria">Peso Normal (IMC 18.5 – 24.9)</div>
+    <h2>Objetivo: Mantener equilibrio y bienestar físico</h2>
+
+    <table>
+        <tr>
+            <th>Día</th>
+            <th>Desayuno</th>
+            <th>Merienda Mañana</th>
+            <th>Almuerzo</th>
+            <th>Merienda Tarde</th>
+            <th>Cena</th>
+        </tr>
+        <tr><td>Lunes</td><td>Pan integral y frutas</td><td>Yogur natural</td><td>Pescado con verduras</td><td>Fruta fresca</td><td>Sopa y pan</td></tr>
+        <tr><td>Martes</td><td>Avena con miel</td><td>Queso fresco</td><td>Ensalada con garbanzos</td><td>Puñado de nueces</td><td>Verduras salteadas</td></tr>
+        <tr><td>Miércoles</td><td>Leche con pan</td><td>Fruta</td><td>Pollo con ensalada</td><td>Batido natural</td><td>Sopa ligera</td></tr>
+        <tr><td>Jueves</td><td>Pan con aceite de oliva</td><td>Yogur</td><td>Carne con legumbres</td><td>Frutas secas</td><td>Pescado al horno</td></tr>
+        <tr><td>Viernes</td><td>Cereales integrales</td><td>Manzana</td><td>Lentejas con arroz</td><td>Pan con queso</td><td>Verduras y pan</td></tr>
+        <tr><td>Sábado</td><td>Batido natural</td><td>Puñado de almendras</td><td>Pasta con verduras</td><td>Fruta</td><td>Ensalada fresca</td></tr>
+        <tr><td>Domingo</td><td>Pan con miel</td><td>Yogur natural</td><td>Carne magra con papa</td><td>Queso fresco</td><td>Sopa de verduras</td></tr>
+    </table>
+
+    <div class="ejercicio">
+        <h3>Rutina recomendada:</h3>
+        <ul>
+            <li>Ejercicio cardiovascular moderado: caminar, nadar o bicicleta (45 min diarios).</li>
+            <li>Fuerza 3 veces por semana: abdominales, planchas, sentadillas.</li>
+            <li>Deportes recreativos o danza.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- SOBREPESO -->
+<section class="sobre">
+    <div class="categoria">Sobrepeso (IMC 25 – 29.9)</div>
+    <h2>Objetivo: Reducir grasa corporal gradualmente</h2>
+
+    <table>
+        <tr>
+            <th>Día</th>
+            <th>Desayuno</th>
+            <th>Merienda Mañana</th>
+            <th>Almuerzo</th>
+            <th>Merienda Tarde</th>
+            <th>Cena</th>
+        </tr>
+        <tr><td>Lunes</td><td>Avena y fruta</td><td>Manzana</td><td>Ensalada con pollo</td><td>Yogur bajo en grasa</td><td>Sopa de verduras</td></tr>
+        <tr><td>Martes</td><td>Pan integral y té</td><td>Nueces</td><td>Legumbres cocidas</td><td>Fruta</td><td>Pescado con vegetales</td></tr>
+        <tr><td>Miércoles</td><td>Batido natural</td><td>Queso fresco</td><td>Pollo con ensalada verde</td><td>Puñado de almendras</td><td>Sopa ligera</td></tr>
+        <tr><td>Jueves</td><td>Yogur natural</td><td>Frutas frescas</td><td>Carne magra y arroz integral</td><td>Té verde</td><td>Verduras al vapor</td></tr>
+        <tr><td>Viernes</td><td>Cereal integral</td><td>Manzana</td><td>Lentejas con verduras</td><td>Fruta fresca</td><td>Pollo a la plancha</td></tr>
+        <tr><td>Sábado</td><td>Pan integral con aceite de oliva</td><td>Puñado de nueces</td><td>Pescado y ensalada</td><td>Yogur</td><td>Sopa con pan integral</td></tr>
+        <tr><td>Domingo</td><td>Batido de frutas</td><td>Fruta seca</td><td>Legumbres y ensalada</td><td>Té natural</td><td>Verduras cocidas</td></tr>
+    </table>
+
+    <div class="ejercicio">
+        <h3>Rutina recomendada:</h3>
+        <ul>
+            <li>Caminar rápido o bailar (45-60 min diarios).</li>
+            <li>Bicicleta o natación 3 veces por semana.</li>
+            <li>Ejercicios suaves de abdomen y piernas.</li>
+            <li>Evitar impacto fuerte en rodillas.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- OBESIDAD -->
+<section class="obeso">
+    <div class="categoria">Obesidad (IMC ≥ 30)</div>
+    <h2>Objetivo: Bajar peso de forma segura y constante</h2>
+
+    <table>
+        <tr>
+            <th>Día</th>
+            <th>Desayuno</th>
+            <th>Merienda Mañana</th>
+            <th>Almuerzo</th>
+            <th>Merienda Tarde</th>
+            <th>Cena</th>
+        </tr>
+        <tr><td>Lunes</td><td>Avena y fruta</td><td>Té verde</td><td>Verduras cocidas con pollo</td><td>Fruta fresca</td><td>Sopa de verduras</td></tr>
+        <tr><td>Martes</td><td>Pan integral</td><td>Manzana</td><td>Legumbres cocidas</td><td>Yogur natural</td><td>Pescado al vapor</td></tr>
+        <tr><td>Miércoles</td><td>Té con pan integral</td><td>Fruta</td><td>Ensalada mixta</td><td>Té natural</td><td>Sopa vegetal</td></tr>
+        <tr><td>Jueves</td><td>Yogur sin azúcar</td><td>Fruta</td><td>Verduras con legumbres</td><td>Té verde</td><td>Pescado y ensalada</td></tr>
+        <tr><td>Viernes</td><td>Avena y agua</td><td>Té</td><td>Pollo al vapor</td><td>Fruta</td><td>Sopa vegetal</td></tr>
+        <tr><td>Sábado</td><td>Pan integral y fruta</td><td>Yogur</td><td>Legumbres cocidas</td><td>Té</td><td>Verduras cocidas</td></tr>
+        <tr><td>Domingo</td><td>Té verde y avena</td><td>Manzana</td><td>Pescado y ensalada</td><td>Fruta</td><td>Sopa ligera</td></tr>
+    </table>
+
+    <div class="ejercicio">
+        <h3>Rutina recomendada:</h3>
+        <ul>
+            <li>Caminatas ligeras (20-40 min diarios).</li>
+            <li>Ejercicios en agua o bicicleta estática.</li>
+            <li>Estiramientos y respiración profunda.</li>
+            <li>Evitar correr o levantar peso excesivo.</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    Proyecto educativo-Plan Nutricional y Rutina de Ejercicios
+</footer>
+
+</body>
+</html>
